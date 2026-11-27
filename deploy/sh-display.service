@@ -1,0 +1,12 @@
+[Unit]
+Description=SH Display - update e-paper
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=pi
+WorkingDirectory=/home/pi/sh-display
+ExecStart=/usr/bin/python3 -m shdisplay
+TimeoutStartSec=120
+Nice=10

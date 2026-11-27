@@ -1,0 +1,9 @@
+.env
+config.ini
+serviceAccount.json
+state/
+__pycache__/
+*.pyc
+preview*.png
+# old Spring Boot app; contains credentials
+archive/
